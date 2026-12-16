@@ -191,7 +191,7 @@ void changeQuantity(vector<CartItem>& cart) {
     cout << "Такого товара нет.\n";
 }
 
-// Макутин Данир Ильдарович
+//  Пальвинская Виктория Константиновна
 
 void saveReceipt(const vector<CartItem>& cart, double total,
                  const string& type, const string& details, const string& time) {
@@ -208,7 +208,7 @@ void saveReceipt(const vector<CartItem>& cart, double total,
     f << "Оплата: успешно (демонстрационный режим)\nСпасибо за заказ!\n";
 }
 
-// Пальвинская Виктория Константиновна
+// Макутин Данир Ильдарович
 
 int main() {
     SetConsoleOutputCP(1251);
